@@ -1,12 +1,19 @@
 # Team Members
 Ian Lukidis
-Jenine Ellis
-Charles Monuma
-Daniel Fripp
-John Dahle
-Madeleine Kemeny
 
+Jenine Ellis
+
+Charles Monuma
+
+Daniel Fripp
+
+John Dahle
+
+Madeleine Kemeny
+***
 # Project Timeline
+***
+
 ## Day 1 (June 6)
 Divide into groups
 Research APIs
@@ -102,4 +109,4 @@ User logs in and selects an event and gets playlist
 
 User can logout
 
-V2User logs in and gets playlist and plays music?
+User logs in and gets playlist and plays music?
