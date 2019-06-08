@@ -2,29 +2,21 @@
 # Project Timeline
 ***
 
-## Day 1 (June 6)
-Divide into groups
-Research APIs
-Outline Project Ideas
-Submit Project Proposal
-Begin Initial Design work
 
-## Day 2 (June 8)
-Dive into project development
-check in with instructors and TAs
-
-## Day 3 (June 11)
-Continue with project development
-
-## Day 4 (June 13)
-Continue with Project development
-
-## Day 5 (June 15)
-Continue with Project development
-Prepare for presentations
-
-## Day 6 (June 18)
-Give presentations
+| Day           | Date          | Objective                           | Status     |
+| ------------- |:------------- |:----------------------------------- |:----------:|
+| Day 1         | June 6        | Divide into groups                  | Completed  |
+|               |               | Research APIs                       | Completed  |
+|               |               | Outline Project Ideas               | Completed  |
+|               |               | Submit Project Proposal             | In Progress|
+|               |               | Begin Initial Design work           | In Progress|
+| Day 2         | June 8        | Dive into project development       | To Do      |
+|               |               | Check in with instructors and TAs   | To Do      |
+| Day 3         | June 11       | Continue with project development   | To Do      |
+| Day 4         | June 13       | Continue with project development   | To Do      |
+| Day 5         | June 15       | Continue with Project development   | To Do      |
+|               |               | Prepare for presentations           | To Do      |
+| Day 6         | June 18       | Give presentations                  | To Do      |
 
 
 # Project Code Requirements
