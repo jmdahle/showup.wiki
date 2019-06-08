@@ -1,4 +1,3 @@
-# Process
 ## Discovery
 ### Project Suggestions from Brainstorming session
 
