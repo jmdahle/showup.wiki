@@ -22,7 +22,7 @@
 # Project Code Requirements
 * Min of 2 APIs
 * Ajax to pull data from APIs
-* Use at lease one new library or technology we haven't discussed
+* Use at least one new library or technology we haven't discussed
 * Polished UI
 * Clean code and consistent coding standards are followed
 * Do NOT use alerts, confirms or prompts (use Modals)
