@@ -15,6 +15,10 @@ ENJOY!
 
 [Project Requirements](https://github.com/jmdahle/team3project/wiki/Team-3-Project-Requirements-and-Timeline)
 
+### Day 2
+
+### Day 3
+
 
 [Discovery](https://github.com/jmdahle/team3project/wiki/Process-Discovery)
 
