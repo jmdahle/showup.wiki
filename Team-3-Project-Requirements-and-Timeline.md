@@ -37,10 +37,10 @@ Bonus Points
 * Alternate CSS Framework Materialize
 
 # Project Presentation Requirements
-* The overall concept of your application
 * Motivation
-* Design process
+* The overall concept of your application 2nd IMPORTANT
+* Demo of product 1st IMPORTANT
 * Tech used
-* Demo of product
+* Design process
 * Directions for future development RETRO
 * Be professional and informed
